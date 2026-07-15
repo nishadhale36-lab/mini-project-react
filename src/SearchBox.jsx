@@ -37,10 +37,13 @@ export default function SearchBox() {
           helperText={error ? "City name cannot be empty" : ""}
           value={city}
           onChange={handleChange}
-          inputProps={{
-            "aria-label": "City Name",
-            "aria-invalid": error,
+          slotProps={{
+            htmlInput: {
+              "aria-label": "City Name",
+              "aria-invalid": error,
+            },
           }}
+          sx={{ mb: 2 }}
         />
         <br />
         <br />
